@@ -86,4 +86,51 @@
       <CENA>140</CENA>
     </JIDLO>
   </MENU>
+  <MENU>
+    <DATUM>22.12.2026</DATUM>
+    <JIDLO>
+      <TYP>polevka</TYP>
+      <NAZEV><![CDATA[Rajská]]></NAZEV>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>22.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Vepřo – knedlo – zelo]]></NAZEV>
+      <CENA>140</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>22.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Čočka na kyselo, klobása, chléb]]></NAZEV>
+      <CENA>140</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>22.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[400g Šopský salát]]></NAZEV>
+      <CENA>140</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>22.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Smažený květák, brambor, tatarka]]></NAZEV>
+      <CENA>150</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>22.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Smažená kuřecí kapsa se šunkou a sýrem, americké brambory, tatarka]]></NAZEV>
+      <CENA>160</CENA>
+    </JIDLO>
+  </MENU>
 </MENICKA>
