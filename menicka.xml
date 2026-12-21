@@ -1,3 +1,97 @@
 <?xml version="1.0" encoding="utf-8"?>
 <MENICKA>
+  <MENU>
+    <DATUM>20.12.2026</DATUM>
+    <JIDLO>
+      <TYP>polevka</TYP>
+      <NAZEV><![CDATA[Kuřecí]]></NAZEV>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>20.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Kuřecí prsa v smetanovo-česnekové omáčce, těstoviny]]></NAZEV>
+      <CENA>150</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>20.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Vepřový plátek, paprika, sýr, brambor]]></NAZEV>
+      <CENA>150</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>20.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Vepřo-knedlo-zelo]]></NAZEV>
+      <CENA>150</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>20.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Holandský řízek, brambor]]></NAZEV>
+      <CENA>150</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>20.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Smažená gouda se šunkou, americké brambory, tatarka]]></NAZEV>
+      <CENA>170</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>21.12.2026</DATUM>
+    <JIDLO>
+      <TYP>polevka</TYP>
+      <NAZEV><![CDATA[Fazolová]]></NAZEV>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>21.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Vinařské vepřové kotlety, brambor]]></NAZEV>
+      <CENA>140</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>21.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Neapolské kuřecí stehno, rýže]]></NAZEV>
+      <CENA>140</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>21.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[400g Zeleninový salát, těstoviny, šunka]]></NAZEV>
+      <CENA>140</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>21.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Smažený kuřecí řízek, brambor]]></NAZEV>
+      <CENA>140</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>21.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Smažená gouda se šunkou, americké brambory, tatarka]]></NAZEV>
+      <CENA>160</CENA>
+    </JIDLO>
+  </MENU>
 </MENICKA>
