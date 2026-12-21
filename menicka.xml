@@ -133,4 +133,43 @@
       <CENA>160</CENA>
     </JIDLO>
   </MENU>
+  <MENU>
+    <DATUM>23.12.2026</DATUM>
+    <JIDLO>
+      <TYP>polevka</TYP>
+      <NAZEV><![CDATA[Žampiónová]]></NAZEV>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>23.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Pečená krkovička na žampiónech, těstoviny]]></NAZEV>
+      <CENA>140</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>23.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Kuřecí kapsa (gouda, šunka), brambor]]></NAZEV>
+      <CENA>140</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>23.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[400g Řecký salát s gyrosem]]></NAZEV>
+      <CENA>140</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>23.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[100g ahooj]]></NAZEV>
+      <CENA>1</CENA>
+    </JIDLO>
+  </MENU>
 </MENICKA>
