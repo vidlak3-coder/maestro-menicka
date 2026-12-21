@@ -172,4 +172,12 @@
       <CENA>1</CENA>
     </JIDLO>
   </MENU>
+  <MENU>
+    <DATUM>23.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[150g ahoooj]]></NAZEV>
+      <CENA>2</CENA>
+    </JIDLO>
+  </MENU>
 </MENICKA>
