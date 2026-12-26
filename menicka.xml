@@ -39,4 +39,35 @@
       <CENA>170</CENA>
     </JIDLO>
   </MENU>
+  <MENU>
+    <DATUM>28.12.2026</DATUM>
+    <JIDLO>
+      <TYP>polevka</TYP>
+      <NAZEV><![CDATA[Zeleninová]]></NAZEV>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>28.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Vepřová krkovička, červené zelí, knedlík]]></NAZEV>
+      <CENA>140</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>28.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Pražské kuřecí nudličky, rýže]]></NAZEV>
+      <CENA>140</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>28.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[400g Zeleninový salát s červenou řepou a kuřecím masem]]></NAZEV>
+      <CENA>140</CENA>
+    </JIDLO>
+  </MENU>
 </MENICKA>
