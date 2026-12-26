@@ -1,136 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
 <MENICKA>
   <MENU>
-    <DATUM>21.12.2026</DATUM>
+    <DATUM>27.12.2026</DATUM>
     <JIDLO>
       <TYP>polevka</TYP>
-      <NAZEV><![CDATA[Fazolová]]></NAZEV>
+      <NAZEV><![CDATA[Kuřecí]]></NAZEV>
     </JIDLO>
   </MENU>
   <MENU>
-    <DATUM>21.12.2026</DATUM>
+    <DATUM>27.12.2026</DATUM>
     <JIDLO>
       <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[180g Vinařské vepřové kotlety, brambor]]></NAZEV>
-      <CENA>140</CENA>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>21.12.2026</DATUM>
-    <JIDLO>
-      <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[180g Neapolské kuřecí stehno, rýže]]></NAZEV>
-      <CENA>140</CENA>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>21.12.2026</DATUM>
-    <JIDLO>
-      <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[400g Zeleninový salát, těstoviny, šunka]]></NAZEV>
-      <CENA>140</CENA>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>21.12.2026</DATUM>
-    <JIDLO>
-      <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[180g Smažený kuřecí řízek, brambor]]></NAZEV>
-      <CENA>140</CENA>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>22.12.2026</DATUM>
-    <JIDLO>
-      <TYP>polevka</TYP>
-      <NAZEV><![CDATA[Rajská]]></NAZEV>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>22.12.2026</DATUM>
-    <JIDLO>
-      <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[180g Vepřo – knedlo – zelo]]></NAZEV>
-      <CENA>140</CENA>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>22.12.2026</DATUM>
-    <JIDLO>
-      <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[180g Čočka na kyselo, klobása, chléb]]></NAZEV>
-      <CENA>140</CENA>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>22.12.2026</DATUM>
-    <JIDLO>
-      <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[400g Šopský salát]]></NAZEV>
-      <CENA>140</CENA>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>22.12.2026</DATUM>
-    <JIDLO>
-      <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[180g Smažený květák, brambor, tatarka]]></NAZEV>
+      <NAZEV><![CDATA[180g Pečené kuře, rýže]]></NAZEV>
       <CENA>150</CENA>
     </JIDLO>
   </MENU>
   <MENU>
-    <DATUM>22.12.2026</DATUM>
+    <DATUM>27.12.2026</DATUM>
     <JIDLO>
       <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[180g Smažená kuřecí kapsa se šunkou a sýrem, americké brambory, tatarka]]></NAZEV>
-      <CENA>160</CENA>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>23.12.2026</DATUM>
-    <JIDLO>
-      <TYP>polevka</TYP>
-      <NAZEV><![CDATA[Žampiónová]]></NAZEV>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>23.12.2026</DATUM>
-    <JIDLO>
-      <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[180g Pečená krkovička na žampiónech, těstoviny]]></NAZEV>
-      <CENA>140</CENA>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>23.12.2026</DATUM>
-    <JIDLO>
-      <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[180g Kuřecí kapsa (gouda, šunka), brambor]]></NAZEV>
-      <CENA>140</CENA>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>23.12.2026</DATUM>
-    <JIDLO>
-      <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[400g Řecký salát s gyrosem]]></NAZEV>
-      <CENA>140</CENA>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>23.12.2026</DATUM>
-    <JIDLO>
-      <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[150g Vepřová směs pikant, bramboračky]]></NAZEV>
-      <CENA>160</CENA>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>23.12.2026</DATUM>
-    <JIDLO>
-      <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[180g Smažená gouda se šunkou, americké brambory, tatarka]]></NAZEV>
+      <NAZEV><![CDATA[180g Vepřové ražniči na plechu, brambor]]></NAZEV>
       <CENA>150</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>27.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Pečená krkovička, červené zelí, kynutý + bramborový knedlík]]></NAZEV>
+      <CENA>150</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>27.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[200g Smažené kuřecí stripsy, hranolky, tatarka]]></NAZEV>
+      <CENA>170</CENA>
     </JIDLO>
   </MENU>
 </MENICKA>
