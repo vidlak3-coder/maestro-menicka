@@ -86,4 +86,259 @@
       <CENA>160</CENA>
     </JIDLO>
   </MENU>
+  <MENU>
+    <DATUM>29.12.2026</DATUM>
+    <JIDLO>
+      <TYP>polevka</TYP>
+      <NAZEV><![CDATA[Gulášová]]></NAZEV>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>29.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[150g Svíčková na smetaně, kynutý knedlík]]></NAZEV>
+      <CENA>150</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>29.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Kuřecí kapsa se šunkou a hermelínem, brambory]]></NAZEV>
+      <CENA>140</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>29.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[400g Zeleninový salát s gyrosem]]></NAZEV>
+      <CENA>140</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>30.12.2026</DATUM>
+    <JIDLO>
+      <TYP>polevka</TYP>
+      <NAZEV><![CDATA[Zabíjačková s kroupami]]></NAZEV>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>30.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Smažený vepřový řízek, šťouchané brambory]]></NAZEV>
+      <CENA>140</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>30.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Kuřecí plátek, česnekovo-smetanová omáčka, těstoviny]]></NAZEV>
+      <CENA>140</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>30.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[400g Zeleninový salát s těstovinami a kuřecím masem]]></NAZEV>
+      <CENA>140</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>31.12.2026</DATUM>
+    <JIDLO>
+      <TYP>polevka</TYP>
+      <NAZEV><![CDATA[Brokolicová]]></NAZEV>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>31.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Smažený květák, brambory]]></NAZEV>
+      <CENA>140</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>31.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Segedínský guláš, knedlík]]></NAZEV>
+      <CENA>140</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>2.1.2027</DATUM>
+    <JIDLO>
+      <TYP>polevka</TYP>
+      <NAZEV><![CDATA[Hovězí vývar]]></NAZEV>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>2.1.2027</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Vepřový plátek s paprikou a sýrem, brambory]]></NAZEV>
+      <CENA>160</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>2.1.2027</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Čertovské kuřecí stehýnko, rýže]]></NAZEV>
+      <CENA>160</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>3.1.2027</DATUM>
+    <JIDLO>
+      <TYP>polevka</TYP>
+      <NAZEV><![CDATA[Kuřecí vývar]]></NAZEV>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>3.1.2027</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Kuře kung-pao, rýže]]></NAZEV>
+      <CENA>160</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>3.1.2027</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Smažený uzený sýr, brambor]]></NAZEV>
+      <CENA>160</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>4.1.2027</DATUM>
+    <JIDLO>
+      <TYP>polevka</TYP>
+      <NAZEV><![CDATA[Boršč]]></NAZEV>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>4.1.2027</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Kuře na paprice, knedlík]]></NAZEV>
+      <CENA>150</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>4.1.2027</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Kotleta po řeznicku, rýže]]></NAZEV>
+      <CENA>150</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>4.1.2027</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[400g Indický salát s kuskusem a kuřecím]]></NAZEV>
+      <CENA>150</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>5.1.2027</DATUM>
+    <JIDLO>
+      <TYP>polevka</TYP>
+      <NAZEV><![CDATA[Zabíjačková s kroupami]]></NAZEV>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>5.1.2027</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Hamburská vepřová plec, těstoviny]]></NAZEV>
+      <CENA>150</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>5.1.2027</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Pečené koleno na zelí, brambory]]></NAZEV>
+      <CENA>150</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>5.1.2027</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[400g Salát Monaco]]></NAZEV>
+      <CENA>150</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>6.1.2027</DATUM>
+    <JIDLO>
+      <TYP>polevka</TYP>
+      <NAZEV><![CDATA[Frankfurtská]]></NAZEV>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>6.1.2027</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Vepřové srdce na smetaně, rýže]]></NAZEV>
+      <CENA>150</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>6.1.2027</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Uzené kuřecí paličky na cibulce, šťouchané brambory]]></NAZEV>
+      <CENA>150</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>6.1.2027</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[400g Šopský salát]]></NAZEV>
+      <CENA>150</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>7.1.2027</DATUM>
+    <JIDLO>
+      <TYP>polevka</TYP>
+      <NAZEV><![CDATA[Valašská kyselice]]></NAZEV>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>7.1.2027</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Kuřecí kapsa (šunka, sýr), brambory]]></NAZEV>
+      <CENA>150</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>7.1.2027</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Kantorská vepřová játra, rýže]]></NAZEV>
+      <CENA>150</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>7.1.2027</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[400g Šišky s mákem]]></NAZEV>
+      <CENA>150</CENA>
+    </JIDLO>
+  </MENU>
 </MENICKA>
