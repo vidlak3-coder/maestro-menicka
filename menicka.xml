@@ -70,4 +70,20 @@
       <CENA>140</CENA>
     </JIDLO>
   </MENU>
+  <MENU>
+    <DATUM>28.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Kuřecí kapsa (gouda, šunka), brambor]]></NAZEV>
+      <CENA>140</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>28.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[150g Vepřová směs pikant, bramboračky]]></NAZEV>
+      <CENA>160</CENA>
+    </JIDLO>
+  </MENU>
 </MENICKA>
