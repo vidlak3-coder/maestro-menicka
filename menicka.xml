@@ -118,6 +118,22 @@
     </JIDLO>
   </MENU>
   <MENU>
+    <DATUM>30.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Uzené kuřecí paličky na cibulce, šťouchané brambory]]></NAZEV>
+      <CENA>140</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>30.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Vepřo-knedlo-zelo]]></NAZEV>
+      <CENA>140</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
     <DATUM>31.12.2026</DATUM>
     <JIDLO>
       <TYP>polevka</TYP>
