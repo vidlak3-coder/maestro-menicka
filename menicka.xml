@@ -1,45 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <MENICKA>
   <MENU>
-    <DATUM>27.12.2026</DATUM>
-    <JIDLO>
-      <TYP>polevka</TYP>
-      <NAZEV><![CDATA[Kuřecí]]></NAZEV>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>27.12.2026</DATUM>
-    <JIDLO>
-      <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[180g Pečené kuře, rýže]]></NAZEV>
-      <CENA>150</CENA>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>27.12.2026</DATUM>
-    <JIDLO>
-      <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[180g Vepřové ražniči na plechu, brambor]]></NAZEV>
-      <CENA>150</CENA>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>27.12.2026</DATUM>
-    <JIDLO>
-      <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[180g Pečená krkovička, červené zelí, kynutý + bramborový knedlík]]></NAZEV>
-      <CENA>150</CENA>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>27.12.2026</DATUM>
-    <JIDLO>
-      <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[200g Smažené kuřecí stripsy, hranolky, tatarka]]></NAZEV>
-      <CENA>170</CENA>
-    </JIDLO>
-  </MENU>
-  <MENU>
     <DATUM>28.12.2026</DATUM>
     <JIDLO>
       <TYP>polevka</TYP>
@@ -346,6 +307,37 @@
     <JIDLO>
       <TYP>jidlo</TYP>
       <NAZEV><![CDATA[400g Šišky s mákem]]></NAZEV>
+      <CENA>150</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>8.1.2027</DATUM>
+    <JIDLO>
+      <TYP>polevka</TYP>
+      <NAZEV><![CDATA[Asijská]]></NAZEV>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>8.1.2027</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[150g Pečená krkovička, červené zelí, kynutý + bramborový knedlík]]></NAZEV>
+      <CENA>150</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>8.1.2027</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Pikantní pečená kuřecí křidélka, brambory]]></NAZEV>
+      <CENA>150</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>8.1.2027</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[400g Salát coleslaw s kuřecím masem]]></NAZEV>
       <CENA>150</CENA>
     </JIDLO>
   </MENU>
