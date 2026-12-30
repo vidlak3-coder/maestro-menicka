@@ -1,53 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <MENICKA>
   <MENU>
-    <DATUM>28.12.2026</DATUM>
-    <JIDLO>
-      <TYP>polevka</TYP>
-      <NAZEV><![CDATA[Zeleninová]]></NAZEV>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>28.12.2026</DATUM>
-    <JIDLO>
-      <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[180g Vepřová krkovička, červené zelí, knedlík]]></NAZEV>
-      <CENA>140</CENA>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>28.12.2026</DATUM>
-    <JIDLO>
-      <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[180g Pražské kuřecí nudličky, rýže]]></NAZEV>
-      <CENA>140</CENA>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>28.12.2026</DATUM>
-    <JIDLO>
-      <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[400g Zeleninový salát s červenou řepou a kuřecím masem]]></NAZEV>
-      <CENA>140</CENA>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>28.12.2026</DATUM>
-    <JIDLO>
-      <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[180g Kuřecí kapsa (gouda, šunka), americké brambory]]></NAZEV>
-      <CENA>150</CENA>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>28.12.2026</DATUM>
-    <JIDLO>
-      <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[150g Vepřová směs pikant, bramboračky]]></NAZEV>
-      <CENA>160</CENA>
-    </JIDLO>
-  </MENU>
-  <MENU>
     <DATUM>29.12.2026</DATUM>
     <JIDLO>
       <TYP>polevka</TYP>
@@ -355,6 +308,29 @@
       <TYP>jidlo</TYP>
       <NAZEV><![CDATA[400g Salát coleslaw s kuřecím masem]]></NAZEV>
       <CENA>150</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>9.1.2027</DATUM>
+    <JIDLO>
+      <TYP>polevka</TYP>
+      <NAZEV><![CDATA[Hovězí]]></NAZEV>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>9.1.2027</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Zapékané rybí filé s vejcem a sýrem, brambory]]></NAZEV>
+      <CENA>160</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>9.1.2027</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Kuřecí nudličky se smetanovo-česnekovou omáčkou, těstoviny]]></NAZEV>
+      <CENA>160</CENA>
     </JIDLO>
   </MENU>
 </MENICKA>
