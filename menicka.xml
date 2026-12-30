@@ -110,6 +110,14 @@
     </JIDLO>
   </MENU>
   <MENU>
+    <DATUM>31.12.2026</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Smažený sýr, americké brambory, tatarka]]></NAZEV>
+      <CENA>155</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
     <DATUM>2.1.2027</DATUM>
     <JIDLO>
       <TYP>polevka</TYP>
