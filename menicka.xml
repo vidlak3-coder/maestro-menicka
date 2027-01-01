@@ -1,53 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <MENICKA>
   <MENU>
-    <DATUM>30.12.2026</DATUM>
-    <JIDLO>
-      <TYP>polevka</TYP>
-      <NAZEV><![CDATA[Zabíjačková s kroupami]]></NAZEV>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>30.12.2026</DATUM>
-    <JIDLO>
-      <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[180g Smažený vepřový řízek, šťouchané brambory]]></NAZEV>
-      <CENA>140</CENA>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>30.12.2026</DATUM>
-    <JIDLO>
-      <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[180g Kuřecí plátek, česnekovo-smetanová omáčka, těstoviny]]></NAZEV>
-      <CENA>140</CENA>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>30.12.2026</DATUM>
-    <JIDLO>
-      <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[400g Zeleninový salát s těstovinami a kuřecím masem]]></NAZEV>
-      <CENA>140</CENA>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>30.12.2026</DATUM>
-    <JIDLO>
-      <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[180g Uzené kuřecí paličky na cibulce, šťouchané brambory]]></NAZEV>
-      <CENA>140</CENA>
-    </JIDLO>
-  </MENU>
-  <MENU>
-    <DATUM>30.12.2026</DATUM>
-    <JIDLO>
-      <TYP>jidlo</TYP>
-      <NAZEV><![CDATA[180g Vepřo-knedlo-zelo]]></NAZEV>
-      <CENA>140</CENA>
-    </JIDLO>
-  </MENU>
-  <MENU>
     <DATUM>31.12.2026</DATUM>
     <JIDLO>
       <TYP>polevka</TYP>
@@ -323,6 +276,37 @@
       <TYP>jidlo</TYP>
       <NAZEV><![CDATA[150g Hovězí guláš, houskový knedlík]]></NAZEV>
       <CENA>160</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>11.1.2027</DATUM>
+    <JIDLO>
+      <TYP>polevka</TYP>
+      <NAZEV><![CDATA[Pórková]]></NAZEV>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>11.1.2027</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Smažený krůtí řízek, šťouchané brambory]]></NAZEV>
+      <CENA>160</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>11.1.2027</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[180g Kuřecí plátek na žampiónech, těstoviny]]></NAZEV>
+      <CENA>150</CENA>
+    </JIDLO>
+  </MENU>
+  <MENU>
+    <DATUM>11.1.2027</DATUM>
+    <JIDLO>
+      <TYP>jidlo</TYP>
+      <NAZEV><![CDATA[400g Těstovinový salát se sýrem a slaninou]]></NAZEV>
+      <CENA>150</CENA>
     </JIDLO>
   </MENU>
 </MENICKA>
